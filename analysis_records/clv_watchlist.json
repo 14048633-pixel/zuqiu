@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T05:31:37.960716+00:00",
+ "generated_at": "2026-11-29T09:33:10.262816+00:00",
  "window_min": 15.0,
  "legs": [
   {
@@ -278,6 +278,39 @@
    "ko_utc": "2026-11-29T07:30:00+00:00"
   },
   {
+   "row_id": "61d0e76028a91bdb",
+   "ledger": "shadow",
+   "event_id": 216063,
+   "mkt": "ou",
+   "line": 2.5,
+   "side": "under",
+   "pick": "小2.5",
+   "league": "Trendyol Super Lig",
+   "ko_utc": "2026-11-29T10:30:00+00:00"
+  },
+  {
+   "row_id": "b88d04bdf1d74e06",
+   "ledger": "shadow",
+   "event_id": 210916,
+   "mkt": "ou",
+   "line": 2.5,
+   "side": "over",
+   "pick": "大2.5",
+   "league": "Eredivisie",
+   "ko_utc": "2026-11-29T11:15:00+00:00"
+  },
+  {
+   "row_id": "e774635aef6fd73a",
+   "ledger": "shadow",
+   "event_id": 210185,
+   "mkt": "ou",
+   "line": 2.5,
+   "side": "over",
+   "pick": "大2.5",
+   "league": "Serie A",
+   "ko_utc": "2026-11-29T11:30:00+00:00"
+  },
+  {
    "row_id": "220210",
    "ledger": "audit",
    "event_id": 220210,
@@ -397,6 +430,39 @@
    "pick": "小2.5",
    "league": "K League 1",
    "ko_utc": "2026-11-29T07:30:00+00:00"
+  },
+  {
+   "row_id": "216063",
+   "ledger": "audit",
+   "event_id": 216063,
+   "mkt": "ou",
+   "line": 2.5,
+   "side": "under",
+   "pick": "小2.5",
+   "league": "Trendyol Super Lig",
+   "ko_utc": "2026-11-29T10:30:00+00:00"
+  },
+  {
+   "row_id": "210916",
+   "ledger": "audit",
+   "event_id": 210916,
+   "mkt": "ou",
+   "line": 2.5,
+   "side": "over",
+   "pick": "大2.5",
+   "league": "Eredivisie",
+   "ko_utc": "2026-11-29T11:15:00+00:00"
+  },
+  {
+   "row_id": "210185",
+   "ledger": "audit",
+   "event_id": 210185,
+   "mkt": "ou",
+   "line": 2.5,
+   "side": "over",
+   "pick": "大2.5",
+   "league": "Serie A",
+   "ko_utc": "2026-11-29T11:30:00+00:00"
   }
  ]
 }
