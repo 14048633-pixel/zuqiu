@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T02:31:37.634435+00:00",
+ "generated_at": "2026-11-29T04:13:47.333743+00:00",
  "window_min": 15.0,
  "legs": [
   {
@@ -1785,6 +1785,105 @@
    "ko_utc": "2026-11-29T03:45:00+00:00"
   },
   {
+   "row_id": "e6ca11112e989a10",
+   "ledger": "shadow",
+   "event_id": 643056,
+   "mkt": "ou",
+   "line": 2.5,
+   "side": "over",
+   "pick": "大2.5",
+   "league": "K League 1",
+   "ko_utc": "2026-11-29T05:00:00+00:00"
+  },
+  {
+   "row_id": "e4df3b7a518ecc30",
+   "ledger": "shadow",
+   "event_id": 212353,
+   "mkt": "1x2",
+   "line": null,
+   "side": "AWAY",
+   "pick": "客胜",
+   "league": "J1 League",
+   "ko_utc": "2026-11-29T05:00:00+00:00"
+  },
+  {
+   "row_id": "a2978f57e3d21ee1",
+   "ledger": "shadow",
+   "event_id": 212353,
+   "mkt": "ou",
+   "line": 2.5,
+   "side": "over",
+   "pick": "大2.5",
+   "league": "J1 League",
+   "ko_utc": "2026-11-29T05:00:00+00:00"
+  },
+  {
+   "row_id": "3cb278c63ba96755",
+   "ledger": "shadow",
+   "event_id": 212349,
+   "mkt": "ou",
+   "line": 2.5,
+   "side": "under",
+   "pick": "小2.5",
+   "league": "J1 League",
+   "ko_utc": "2026-11-29T05:00:00+00:00"
+  },
+  {
+   "row_id": "f978000c14eedbbd",
+   "ledger": "shadow",
+   "event_id": 212350,
+   "mkt": "1x2",
+   "line": null,
+   "side": "HOME",
+   "pick": "主胜",
+   "league": "J1 League",
+   "ko_utc": "2026-11-29T06:00:00+00:00"
+  },
+  {
+   "row_id": "91edf8f60aa6fe78",
+   "ledger": "shadow",
+   "event_id": 212350,
+   "mkt": "ou",
+   "line": 2.5,
+   "side": "under",
+   "pick": "小2.5",
+   "league": "J1 League",
+   "ko_utc": "2026-11-29T06:00:00+00:00"
+  },
+  {
+   "row_id": "3cf53b2741061559",
+   "ledger": "shadow",
+   "event_id": 212346,
+   "mkt": "1x2",
+   "line": null,
+   "side": "HOME",
+   "pick": "主胜",
+   "league": "J1 League",
+   "ko_utc": "2026-11-29T06:00:00+00:00"
+  },
+  {
+   "row_id": "86a6b54ffc9481df",
+   "ledger": "shadow",
+   "event_id": 212346,
+   "mkt": "ou",
+   "line": 3.5,
+   "side": "over",
+   "pick": "大3.5",
+   "league": "J1 League",
+   "ko_utc": "2026-11-29T06:00:00+00:00"
+  },
+  {
+   "row_id": "606bf9b62816f368",
+   "ledger": "shadow",
+   "event_id": 212346,
+   "mkt": "ou",
+   "line": 3.5,
+   "side": "under",
+   "pick": "小3.5",
+   "league": "J1 League",
+   "ko_utc": "2026-11-29T06:00:00+00:00"
+  },
+  {
    "row_id": "220210",
    "ledger": "audit",
    "event_id": 220210,
@@ -1871,6 +1970,61 @@
    "pick": "大3.5",
    "league": "MLS",
    "ko_utc": "2026-11-29T03:45:00+00:00"
+  },
+  {
+   "row_id": "643056",
+   "ledger": "audit",
+   "event_id": 643056,
+   "mkt": "ou",
+   "line": 2.5,
+   "side": "over",
+   "pick": "大2.5",
+   "league": "K League 1",
+   "ko_utc": "2026-11-29T05:00:00+00:00"
+  },
+  {
+   "row_id": "212353",
+   "ledger": "audit",
+   "event_id": 212353,
+   "mkt": "ou",
+   "line": 2.5,
+   "side": "over",
+   "pick": "大2.5",
+   "league": "J1 League",
+   "ko_utc": "2026-11-29T05:00:00+00:00"
+  },
+  {
+   "row_id": "212349",
+   "ledger": "audit",
+   "event_id": 212349,
+   "mkt": "ou",
+   "line": 2.5,
+   "side": "under",
+   "pick": "小2.5",
+   "league": "J1 League",
+   "ko_utc": "2026-11-29T05:00:00+00:00"
+  },
+  {
+   "row_id": "212350",
+   "ledger": "audit",
+   "event_id": 212350,
+   "mkt": "ou",
+   "line": 2.5,
+   "side": "under",
+   "pick": "小2.5",
+   "league": "J1 League",
+   "ko_utc": "2026-11-29T06:00:00+00:00"
+  },
+  {
+   "row_id": "212346",
+   "ledger": "audit",
+   "event_id": 212346,
+   "mkt": "1x2",
+   "line": 3.5,
+   "side": "HOME",
+   "pick": "主胜",
+   "league": "J1 League",
+   "ko_utc": "2026-11-29T06:00:00+00:00"
   }
  ]
 }
