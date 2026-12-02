@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T23:21:35.076634+00:00",
+ "generated_at": "2026-12-02T00:20:54.391540+00:00",
  "window_min": 15.0,
  "legs": [
   {
@@ -190,6 +190,17 @@
    "ko_utc": "2026-12-02T00:00:00+00:00"
   },
   {
+   "row_id": "442bb07b8d5c73cb",
+   "ledger": "shadow",
+   "event_id": 655480,
+   "mkt": "ou",
+   "line": 2.5,
+   "side": "under",
+   "pick": "小2.5",
+   "league": "Categoría Primera A",
+   "ko_utc": "2026-12-02T01:30:00+00:00"
+  },
+  {
    "row_id": "220210",
    "ledger": "audit",
    "event_id": 220210,
@@ -221,6 +232,17 @@
    "pick": "大2.5",
    "league": "Liga MX Apertura",
    "ko_utc": "2026-12-02T00:00:00+00:00"
+  },
+  {
+   "row_id": "655480",
+   "ledger": "audit",
+   "event_id": 655480,
+   "mkt": "ou",
+   "line": 2.5,
+   "side": "under",
+   "pick": "小2.5",
+   "league": "Categoría Primera A",
+   "ko_utc": "2026-12-02T01:30:00+00:00"
   }
  ]
 }
