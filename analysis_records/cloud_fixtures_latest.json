@@ -1,10 +1,10 @@
 {
- "window": "12-10 13:10 BJT -> 12-12 01:10 BJT",
+ "window": "12-10 19:00 BJT -> 12-12 07:00 BJT",
  "window_utc": [
-  "2026-12-10T05:10:00Z",
-  "2026-12-11T17:10:00Z"
+  "2026-12-10T11:00:00Z",
+  "2026-12-11T23:00:00Z"
  ],
- "generated": "2026-12-10T05:10:26.234105+00:00",
+ "generated": "2026-12-10T11:00:02.825045+00:00",
  "matches": [
   {
    "id": 654220,
@@ -209,15 +209,207 @@
    "home_id": 425,
    "away_id": 428,
    "status": "notstarted"
+  },
+  {
+   "id": 654347,
+   "league": "Saudi Pro League",
+   "kickoff": "12-12 01:30",
+   "kickoff_iso": "2026-12-11T17:30:00+00:00",
+   "ct": "2026-12-11T17:30:00+00:00",
+   "home": "Al-Ittihad",
+   "away": "Al-Ahli",
+   "home_id": 271,
+   "away_id": 258,
+   "status": "notstarted"
+  },
+  {
+   "id": 214673,
+   "league": "Superliga",
+   "kickoff": "12-12 02:00",
+   "kickoff_iso": "2026-12-11T18:00:00+00:00",
+   "ct": "2026-12-11T18:00:00+00:00",
+   "home": "FC Universitatea Cluj",
+   "away": "CFR 1907 Cluj",
+   "home_id": 355,
+   "away_id": 363,
+   "status": "notstarted"
+  },
+  {
+   "id": 580604,
+   "league": "Ligue 2",
+   "kickoff": "12-12 03:00",
+   "kickoff_iso": "2026-12-11T19:00:00+00:00",
+   "ct": "2026-12-11T19:00:00+00:00",
+   "home": "US Boulogne Côte-d'Opale",
+   "away": "Rodez AF",
+   "home_id": 1688,
+   "away_id": 1699,
+   "status": "notstarted"
+  },
+  {
+   "id": 580603,
+   "league": "Ligue 2",
+   "kickoff": "12-12 03:00",
+   "kickoff_iso": "2026-12-11T19:00:00+00:00",
+   "ct": "2026-12-11T19:00:00+00:00",
+   "home": "Stade Lavallois",
+   "away": "USL Dunkerque",
+   "home_id": 1613,
+   "away_id": 1640,
+   "status": "notstarted"
+  },
+  {
+   "id": 580599,
+   "league": "Ligue 2",
+   "kickoff": "12-12 03:00",
+   "kickoff_iso": "2026-12-11T19:00:00+00:00",
+   "ct": "2026-12-11T19:00:00+00:00",
+   "home": "Nantes",
+   "away": "Annecy FC",
+   "home_id": 113,
+   "away_id": 1690,
+   "status": "notstarted"
+  },
+  {
+   "id": 580598,
+   "league": "Ligue 2",
+   "kickoff": "12-12 03:00",
+   "kickoff_iso": "2026-12-11T19:00:00+00:00",
+   "ct": "2026-12-11T19:00:00+00:00",
+   "home": "Nancy",
+   "away": "Clermont Foot",
+   "home_id": 1620,
+   "away_id": 1309,
+   "status": "notstarted"
+  },
+  {
+   "id": 580596,
+   "league": "Ligue 2",
+   "kickoff": "12-12 03:00",
+   "kickoff_iso": "2026-12-11T19:00:00+00:00",
+   "ct": "2026-12-11T19:00:00+00:00",
+   "home": "Guingamp",
+   "away": "Dijon",
+   "home_id": 1299,
+   "away_id": 1305,
+   "status": "notstarted"
+  },
+  {
+   "id": 214953,
+   "league": "Segunda División",
+   "kickoff": "12-12 03:30",
+   "kickoff_iso": "2026-12-11T19:30:00+00:00",
+   "ct": "2026-12-11T19:30:00+00:00",
+   "home": "Almería",
+   "away": "Albacete Balompié",
+   "home_id": 1264,
+   "away_id": 1395,
+   "status": "notstarted"
+  },
+  {
+   "id": 213780,
+   "league": "Bundesliga",
+   "kickoff": "12-12 03:30",
+   "kickoff_iso": "2026-12-11T19:30:00+00:00",
+   "ct": "2026-12-11T19:30:00+00:00",
+   "home": "Hamburger SV",
+   "away": "FC Schalke 04",
+   "home_id": 96,
+   "away_id": 1290,
+   "status": "notstarted"
+  },
+  {
+   "id": 211988,
+   "league": "Ekstraklasa",
+   "kickoff": "12-12 03:30",
+   "kickoff_iso": "2026-12-11T19:30:00+00:00",
+   "ct": "2026-12-11T19:30:00+00:00",
+   "home": "Legia Warszawa",
+   "away": "Pogoń Szczecin",
+   "home_id": 403,
+   "away_id": 434,
+   "status": "notstarted"
+  },
+  {
+   "id": 212837,
+   "league": "Pro League",
+   "kickoff": "12-12 03:45",
+   "kickoff_iso": "2026-12-11T19:45:00+00:00",
+   "ct": "2026-12-11T19:45:00+00:00",
+   "home": "KRC Genk",
+   "away": "Oud-Heverlee Leuven",
+   "home_id": 146,
+   "away_id": 242,
+   "status": "notstarted"
+  },
+  {
+   "id": 210555,
+   "league": "Ligue 1",
+   "kickoff": "12-12 03:45",
+   "kickoff_iso": "2026-12-11T19:45:00+00:00",
+   "ct": "2026-12-11T19:45:00+00:00",
+   "home": "AJ Auxerre",
+   "away": "Toulouse",
+   "home_id": 109,
+   "away_id": 104,
+   "status": "notstarted"
+  },
+  {
+   "id": 210206,
+   "league": "Serie A",
+   "kickoff": "12-12 03:45",
+   "kickoff_iso": "2026-12-11T19:45:00+00:00",
+   "ct": "2026-12-11T19:45:00+00:00",
+   "home": "Udinese",
+   "away": "Frosinone",
+   "home_id": 75,
+   "away_id": 1277,
+   "status": "notstarted"
+  },
+  {
+   "id": 215672,
+   "league": "La Liga",
+   "kickoff": "12-12 04:00",
+   "kickoff_iso": "2026-12-11T20:00:00+00:00",
+   "ct": "2026-12-11T20:00:00+00:00",
+   "home": "Elche",
+   "away": "Sevilla",
+   "home_id": 55,
+   "away_id": 52,
+   "status": "notstarted"
+  },
+  {
+   "id": 214215,
+   "league": "Championship",
+   "kickoff": "12-12 04:00",
+   "kickoff_iso": "2026-12-11T20:00:00+00:00",
+   "ct": "2026-12-11T20:00:00+00:00",
+   "home": "Bolton Wanderers",
+   "away": "Wrexham",
+   "home_id": 1247,
+   "away_id": 206,
+   "status": "notstarted"
+  },
+  {
+   "id": 215591,
+   "league": "Liga Portugal Betclic",
+   "kickoff": "12-12 04:15",
+   "kickoff_iso": "2026-12-11T20:15:00+00:00",
+   "ct": "2026-12-11T20:15:00+00:00",
+   "home": "Académico Viseu FC",
+   "away": "FC Arouca",
+   "home_id": 3402,
+   "away_id": 25,
+   "status": "notstarted"
   }
  ],
  "collection_filter": {
   "manifest": "/home/user/football/sync/zuqiu/analysis_records/supported_manifest.json",
-  "n_src": 61,
-  "n_keep": 17,
-  "n_drop": 44,
+  "n_src": 102,
+  "n_keep": 33,
+  "n_drop": 69,
   "drop_reasons": {
-   "league_unmapped": 43,
+   "league_unmapped": 68,
    "team_no_history": 1
   }
  }
