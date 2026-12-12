@@ -1,35 +1,11 @@
 {
- "window": "12-12 13:10 BJT -> 12-14 01:10 BJT",
+ "window": "12-12 19:00 BJT -> 12-14 07:00 BJT",
  "window_utc": [
-  "2026-12-12T05:10:00Z",
-  "2026-12-13T17:10:00Z"
+  "2026-12-12T11:00:00Z",
+  "2026-12-13T23:00:00Z"
  ],
- "generated": "2026-12-12T05:10:30.883062+00:00",
+ "generated": "2026-12-12T11:00:02.431463+00:00",
  "matches": [
-  {
-   "id": 212367,
-   "league": "J1 League",
-   "kickoff": "12-12 15:00",
-   "kickoff_iso": "2026-12-12T07:00:00+00:00",
-   "ct": "2026-12-12T07:00:00+00:00",
-   "home": "Gamba Osaka",
-   "away": "Tokyo Verdy",
-   "home_id": 1939,
-   "away_id": 1946,
-   "status": "notstarted"
-  },
-  {
-   "id": 216074,
-   "league": "Trendyol Super Lig",
-   "kickoff": "12-12 18:30",
-   "kickoff_iso": "2026-12-12T10:30:00+00:00",
-   "ct": "2026-12-12T10:30:00+00:00",
-   "home": "Erzurumspor FK",
-   "away": "Kasımpaşa",
-   "home_id": 1346,
-   "away_id": 187,
-   "status": "notstarted"
-  },
   {
    "id": 224764,
    "league": "League Two",
@@ -715,6 +691,18 @@
    "status": "notstarted"
   },
   {
+   "id": 654225,
+   "league": "Saudi Pro League",
+   "kickoff": "12-13 00:00",
+   "kickoff_iso": "2026-12-12T16:00:00+00:00",
+   "ct": "2026-12-12T16:00:00+00:00",
+   "home": "Al-Nassr",
+   "away": "Al-Shabab",
+   "home_id": 267,
+   "away_id": 264,
+   "status": "notstarted"
+  },
+  {
    "id": 216075,
    "league": "Trendyol Super Lig",
    "kickoff": "12-13 00:00",
@@ -796,18 +784,6 @@
    "away": "Royal Antwerp FC",
    "home_id": 238,
    "away_id": 233,
-   "status": "notstarted"
-  },
-  {
-   "id": 654225,
-   "league": "Saudi Pro League",
-   "kickoff": "12-13 01:30",
-   "kickoff_iso": "2026-12-12T17:30:00+00:00",
-   "ct": "2026-12-12T17:30:00+00:00",
-   "home": "Al-Nassr",
-   "away": "Al-Shabab",
-   "home_id": 267,
-   "away_id": 264,
    "status": "notstarted"
   },
   {
@@ -1661,15 +1637,195 @@
    "home_id": 74,
    "away_id": 68,
    "status": "notstarted"
+  },
+  {
+   "id": 215678,
+   "league": "La Liga",
+   "kickoff": "12-14 01:30",
+   "kickoff_iso": "2026-12-13T17:30:00+00:00",
+   "ct": "2026-12-13T17:30:00+00:00",
+   "home": "Real Sociedad",
+   "away": "Getafe",
+   "home_id": 48,
+   "away_id": 50,
+   "status": "notstarted"
+  },
+  {
+   "id": 214961,
+   "league": "Segunda División",
+   "kickoff": "12-14 01:30",
+   "kickoff_iso": "2026-12-13T17:30:00+00:00",
+   "ct": "2026-12-13T17:30:00+00:00",
+   "home": "Mallorca",
+   "away": "Burgos Club de Fútbol",
+   "home_id": 43,
+   "away_id": 1401,
+   "status": "notstarted"
+  },
+  {
+   "id": 214956,
+   "league": "Segunda División",
+   "kickoff": "12-14 01:30",
+   "kickoff_iso": "2026-12-13T17:30:00+00:00",
+   "ct": "2026-12-13T17:30:00+00:00",
+   "home": "Córdoba",
+   "away": "CD Castellón",
+   "home_id": 1265,
+   "away_id": 1398,
+   "status": "notstarted"
+  },
+  {
+   "id": 212839,
+   "league": "Pro League",
+   "kickoff": "12-14 01:30",
+   "kickoff_iso": "2026-12-13T17:30:00+00:00",
+   "ct": "2026-12-13T17:30:00+00:00",
+   "home": "KV Mechelen",
+   "away": "Royale Union Saint-Gilloise",
+   "home_id": 237,
+   "away_id": 116,
+   "status": "notstarted"
+  },
+  {
+   "id": 215599,
+   "league": "Liga Portugal Betclic",
+   "kickoff": "12-14 02:00",
+   "kickoff_iso": "2026-12-13T18:00:00+00:00",
+   "ct": "2026-12-13T18:00:00+00:00",
+   "home": "Vitória SC",
+   "away": "FC Alverca",
+   "home_id": 36,
+   "away_id": 30,
+   "status": "notstarted"
+  },
+  {
+   "id": 212836,
+   "league": "Pro League",
+   "kickoff": "12-14 02:15",
+   "kickoff_iso": "2026-12-13T18:15:00+00:00",
+   "ct": "2026-12-13T18:15:00+00:00",
+   "home": "KAA Gent",
+   "away": "Sint-Truidense VV",
+   "home_id": 245,
+   "away_id": 244,
+   "status": "notstarted"
+  },
+  {
+   "id": 214672,
+   "league": "Superliga",
+   "kickoff": "12-14 02:30",
+   "kickoff_iso": "2026-12-13T18:30:00+00:00",
+   "ct": "2026-12-13T18:30:00+00:00",
+   "home": "FC Rapid București",
+   "away": "UTA Arad",
+   "home_id": 357,
+   "away_id": 358,
+   "status": "notstarted"
+  },
+  {
+   "id": 213782,
+   "league": "Bundesliga",
+   "kickoff": "12-14 02:30",
+   "kickoff_iso": "2026-12-13T18:30:00+00:00",
+   "ct": "2026-12-13T18:30:00+00:00",
+   "home": "SV Werder Bremen",
+   "away": "Bayer 04 Leverkusen",
+   "home_id": 88,
+   "away_id": 85,
+   "status": "notstarted"
+  },
+  {
+   "id": 210934,
+   "league": "Eredivisie",
+   "kickoff": "12-14 03:00",
+   "kickoff_iso": "2026-12-13T19:00:00+00:00",
+   "ct": "2026-12-13T19:00:00+00:00",
+   "home": "AFC Ajax",
+   "away": "SC Cambuur",
+   "home_id": 122,
+   "away_id": 1324,
+   "status": "notstarted"
+  },
+  {
+   "id": 209678,
+   "league": "Premier League",
+   "kickoff": "12-14 03:00",
+   "kickoff_iso": "2026-12-13T19:00:00+00:00",
+   "ct": "2026-12-13T19:00:00+00:00",
+   "home": "Crystal Palace",
+   "away": "Manchester United",
+   "home_id": 14,
+   "away_id": 17,
+   "status": "notstarted"
+  },
+  {
+   "id": 210559,
+   "league": "Ligue 1",
+   "kickoff": "12-14 03:45",
+   "kickoff_iso": "2026-12-13T19:45:00+00:00",
+   "ct": "2026-12-13T19:45:00+00:00",
+   "home": "Olympique Lyonnais",
+   "away": "Olympique de Marseille",
+   "home_id": 100,
+   "away_id": 98,
+   "status": "notstarted"
+  },
+  {
+   "id": 210205,
+   "league": "Serie A",
+   "kickoff": "12-14 03:45",
+   "kickoff_iso": "2026-12-13T19:45:00+00:00",
+   "ct": "2026-12-13T19:45:00+00:00",
+   "home": "SSC Napoli",
+   "away": "AC Milan",
+   "home_id": 62,
+   "away_id": 63,
+   "status": "notstarted"
+  },
+  {
+   "id": 215677,
+   "league": "La Liga",
+   "kickoff": "12-14 04:00",
+   "kickoff_iso": "2026-12-13T20:00:00+00:00",
+   "ct": "2026-12-13T20:00:00+00:00",
+   "home": "Real Madrid",
+   "away": "Osasuna",
+   "home_id": 57,
+   "away_id": 58,
+   "status": "notstarted"
+  },
+  {
+   "id": 214963,
+   "league": "Segunda División",
+   "kickoff": "12-14 04:00",
+   "kickoff_iso": "2026-12-13T20:00:00+00:00",
+   "ct": "2026-12-13T20:00:00+00:00",
+   "home": "Real Valladolid",
+   "away": "CD Tenerife",
+   "home_id": 1263,
+   "away_id": 1388,
+   "status": "notstarted"
+  },
+  {
+   "id": 215596,
+   "league": "Liga Portugal Betclic",
+   "kickoff": "12-14 04:30",
+   "kickoff_iso": "2026-12-13T20:30:00+00:00",
+   "ct": "2026-12-13T20:30:00+00:00",
+   "home": "FC Porto",
+   "away": "CF Estrela Amadora",
+   "home_id": 35,
+   "away_id": 34,
+   "status": "notstarted"
   }
  ],
  "collection_filter": {
   "manifest": "/home/user/football/sync/zuqiu/analysis_records/supported_manifest.json",
-  "n_src": 329,
-  "n_keep": 138,
-  "n_drop": 191,
+  "n_src": 348,
+  "n_keep": 151,
+  "n_drop": 197,
   "drop_reasons": {
-   "league_unmapped": 188,
+   "league_unmapped": 194,
    "team_no_history": 3
   }
  }
